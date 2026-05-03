@@ -1,0 +1,267 @@
+[
+    {
+        "time": "2026-04-30 23:39:31",
+        "event": "face_missing",
+        "duration_before_trigger": 5.04
+    },
+    {
+        "time": "2026-04-30 23:40:17",
+        "event": "face_missing",
+        "duration_before_trigger": 5.05
+    },
+    {
+        "time": "2026-04-30 23:54:03",
+        "event": "face_missing",
+        "duration_before_trigger": 5.02
+    },
+    {
+        "time": "2026-04-30 23:54:20",
+        "event": "face_missing",
+        "duration_before_trigger": 5.01
+    },
+    {
+        "time": "2026-04-30 23:57:30",
+        "event": "face_missing",
+        "duration_before_trigger": 5.01
+    },
+    {
+        "time": "2026-05-01 00:00:57",
+        "event": "face_missing",
+        "duration_before_trigger": 5.01
+    },
+    {
+        "time": "2026-05-01 00:05:32",
+        "event": "face_missing",
+        "duration_before_trigger": 5.01
+    },
+    {
+        "time": "2026-05-01 00:06:03",
+        "event": "face_missing",
+        "duration_before_trigger": 5.01
+    },
+    {
+        "time": "2026-05-01 00:15:50",
+        "event": "face_missing",
+        "duration_before_trigger": 5.01
+    },
+    {
+        "time": "2026-05-01 00:31:53",
+        "event": "face_missing",
+        "duration_before_trigger": 5.01
+    },
+    {
+        "time": "2026-05-01 00:59:58",
+        "event": "head_turned",
+        "duration_before_trigger": 3.02
+    },
+    {
+        "time": "2026-05-01 01:12:54",
+        "event": "looking_down",
+        "duration_before_trigger": 3.0
+    },
+    {
+        "time": "2026-05-01 01:13:12",
+        "event": "face_missing",
+        "duration_before_trigger": 5.04
+    },
+    {
+        "time": "2026-05-01 01:17:55",
+        "event": "looking_down",
+        "duration_before_trigger": 3.01
+    },
+    {
+        "time": "2026-05-01 01:18:49",
+        "event": "head_turned",
+        "duration_before_trigger": 3.04
+    },
+    {
+        "time": "2026-05-01 01:19:03",
+        "event": "face_missing",
+        "duration_before_trigger": 5.04
+    },
+    {
+        "time": "2026-05-01 22:06:42",
+        "event": "face_missing",
+        "duration_before_trigger": 5.01
+    },
+    {
+        "time": "2026-05-01 22:07:17",
+        "event": "face_missing",
+        "duration_before_trigger": 5.01
+    },
+    {
+        "time": "2026-05-01 22:07:40",
+        "event": "face_missing",
+        "duration_before_trigger": 5.01
+    },
+    {
+        "time": "2026-05-02 23:05:07",
+        "event": "face_missing",
+        "duration_before_trigger": 5.05
+    },
+    {
+        "time": "2026-05-02 23:06:12",
+        "event": "head_turned",
+        "duration_before_trigger": 3.03
+    },
+    {
+        "time": "2026-05-02 23:06:23",
+        "event": "face_missing",
+        "duration_before_trigger": 5.01
+    },
+    {
+        "time": "2026-05-02 23:30:39",
+        "event": "face_missing",
+        "duration_before_trigger": 5.0
+    },
+    {
+        "time": "2026-05-02 23:31:07",
+        "event": "face_missing",
+        "duration_before_trigger": 5.01
+    },
+    {
+        "time": "2026-05-02 23:31:21",
+        "event": "face_missing",
+        "duration_before_trigger": 5.0
+    },
+    {
+        "time": "2026-05-02 23:32:22",
+        "event": "face_missing",
+        "duration_before_trigger": 5.02
+    },
+    {
+        "time": "2026-05-02 23:40:31",
+        "event": "face_missing",
+        "duration_before_trigger": 5.0
+    },
+    {
+        "time": "2026-05-02 23:40:44",
+        "event": "head_turned",
+        "duration_before_trigger": 3.01
+    },
+    {
+        "time": "2026-05-02 23:42:08",
+        "event": "head_turned",
+        "duration_before_trigger": 3.03
+    },
+    {
+        "time": "2026-05-02 23:42:46",
+        "event": "face_missing",
+        "duration_before_trigger": 5.04
+    },
+    {
+        "time": "2026-05-02 23:51:25",
+        "event": "face_missing",
+        "duration_before_trigger": 5.01
+    },
+    {
+        "time": "2026-05-02 23:51:30",
+        "event": "head_turned",
+        "duration_before_trigger": 3.03
+    },
+    {
+        "time": "2026-05-02 23:52:38",
+        "event": "face_missing",
+        "duration_before_trigger": 5.01
+    },
+    {
+        "time": "2026-05-02 23:52:50",
+        "event": "looking_down",
+        "duration_before_trigger": 3.03
+    },
+    {
+        "time": "2026-05-02 23:53:52",
+        "event": "face_missing",
+        "duration_before_trigger": 5.04
+    },
+    {
+        "time": "2026-05-02 23:54:59",
+        "event": "face_missing",
+        "duration_before_trigger": 5.05
+    },
+    {
+        "time": "2026-05-02 23:59:47",
+        "event": "face_missing",
+        "duration_before_trigger": 5.05
+    },
+    {
+        "time": "2026-05-02 23:59:54",
+        "event": "head_turned",
+        "duration_before_trigger": 3.04
+    },
+    {
+        "time": "2026-05-03 00:00:49",
+        "event": "face_missing",
+        "duration_before_trigger": 5.02
+    },
+    {
+        "time": "2026-05-03 00:00:56",
+        "event": "head_turned",
+        "duration_before_trigger": 3.01
+    },
+    {
+        "time": "2026-05-03 00:01:48",
+        "event": "face_missing",
+        "duration_before_trigger": 5.01
+    },
+    {
+        "time": "2026-05-03 00:03:36",
+        "event": "face_missing",
+        "duration_before_trigger": 5.02
+    },
+    {
+        "time": "2026-05-03 00:05:20",
+        "event": "face_missing",
+        "duration_before_trigger": 5.01
+    },
+    {
+        "time": "2026-05-03 00:09:12",
+        "event": "looking_down",
+        "duration_before_trigger": 3.01
+    },
+    {
+        "time": "2026-05-03 00:09:18",
+        "event": "head_turned",
+        "duration_before_trigger": 3.02
+    },
+    {
+        "time": "2026-05-03 00:09:27",
+        "event": "face_missing",
+        "duration_before_trigger": 5.04
+    },
+    {
+        "time": "2026-05-03 00:10:32",
+        "event": "face_missing",
+        "duration_before_trigger": 5.03
+    },
+    {
+        "time": "2026-05-03 00:10:40",
+        "event": "head_turned",
+        "duration_before_trigger": 3.01
+    },
+    {
+        "time": "2026-05-03 00:10:47",
+        "event": "looking_down",
+        "duration_before_trigger": 3.03
+    },
+    {
+        "time": "2026-05-03 01:05:16",
+        "event": "face_missing",
+        "duration_before_trigger": 5.01
+    },
+    {
+        "time": "2026-05-03 01:05:22",
+        "event": "head_turned",
+        "duration_before_trigger": 3.0
+    },
+    {
+        "time": "2026-05-03 01:05:37",
+        "event": "looking_down",
+        "duration_before_trigger": 3.01
+    },
+    {
+        "time": "2026-05-03 01:06:05",
+        "event": "face_missing",
+        "duration_before_trigger": 5.03
+    }
+]
